@@ -6,6 +6,7 @@ It combines domain-based routing, traffic control, rate limiting, WAF filtering,
 
 > ❤️ **Special thanks to [Katirant](https://github.com/aclxkatirant)  for their support and contributions throughout the project.**
 
+> https://github.com/mcnkc/dasiproxyv3 new version
 ---
 
 ## ✨ Features
